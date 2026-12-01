@@ -3,7 +3,7 @@
    (y de 11 a 12 bonos digitales). Para sacarlo: borrar este archivo y su <script> en index.html. */
 (function () {
   if (window.__bonoCartas) return; window.__bonoCartas = 1;
-  var IMG = '/bono-cartas.webp?v=1';
+  var IMG = '/bono-cartas.webp?v=2';
   var LIS = [
     '30 cartitas, una por día: la tocás, se da vuelta, rompés el sello y adentro está la consigna explicada paso a paso.',
     '6 meditaciones guiadas mías, tu rueda de la vida, tu fondo de pantalla 2027 y un ritual para soltar el 2026.',
